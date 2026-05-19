@@ -184622,15 +184622,14 @@
       "symbol": "SIMP",
       "name": "SIMP",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/CHmgojCz8Pk5qgD8nkiiCZvHkZfpfUoYn47aUqWNDZMt/logo.png",
+      "logoURI": "https://simptoken.uk/logo-bg.png",
       "tags": [
         "utility-token"
       ],
       "extensions": {
         "website": "https://simptoken.uk",
         "twitter": "https://x.com/P_T_A_I",
-        "github": "https://github.com/therealcryptrillionaire456/SIMP",
-        "telegram": ""
+        "github": "https://github.com/therealcryptrillionaire456/SIMP"
       }
     }
   ],
